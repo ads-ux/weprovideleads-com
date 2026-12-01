@@ -452,7 +452,17 @@
     html { scroll-behavior: auto; }
     * { transition: none !important; }
   }
-</style><style>@media (max-width: 560px) { .nav-cta { white-space: normal; max-width: 128px; text-align: center; line-height: 1.15; padding: 7px 10px; font-size: 0.78rem; } }</style>
+</style><style>@media (max-width: 560px) { .nav-cta { white-space: normal; max-width: 128px; text-align: center; line-height: 1.15; padding: 7px 10px; font-size: 0.78rem; } }
+  .more-cs { padding: 56px 24px; }
+  .more-cs .more-cs-label { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--blue); margin-bottom: 12px; text-align: center; }
+  .more-cs h2 { text-align: center; margin-bottom: 24px; }
+  .more-cs-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; max-width: 860px; margin: 0 auto; }
+  .more-cs-card { display: block; background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; text-decoration: none; color: inherit; }
+  .more-cs-card:hover { border-color: var(--blue); }
+  .more-cs-card h3 { margin: 0 0 8px; font-size: 1.08rem; color: var(--dark); }
+  .more-cs-card p { margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.55; }
+  @media (max-width: 680px) { .more-cs-grid { grid-template-columns: 1fr; } }
+</style>
 </head>
 <body>
 <div class="topbar">
@@ -617,6 +627,18 @@
 </section>
 
 <!-- 8. FINAL CTA -->
+
+<section class="more-cs" aria-label="More case studies">
+  <div class="section-inner">
+    <div class="more-cs-label">More Case Studies</div>
+    <h2>More contractor results</h2>
+    <div class="more-cs-grid">
+      <a class="more-cs-card" href="/case-study-jd-home-solutions"><h3>JD Home Solutions: 44 leads in 10 weeks</h3><p>How a lighting and exterior cleaning contractor went from one website to six lead sources and 44 exclusive enquiries in ten weeks.</p></a>
+      <a class="more-cs-card" href="/case-study-snow-removal"><h3>Snow Removal: 30 inquiries in 60 days</h3><p>30 unique quote requests from five local snow websites, October 1 to November 30, 2026. Inquiries, not booked jobs.</p></a>
+    </div>
+  </div>
+</section>
+
 <div class="cta-band">
   <h2>Could Your Trade Be Next?</h2>
   <p>We build and operate local websites that generate contractor inquiries &mdash; your first 5 leads free, then a flat monthly fee keeps that website&rsquo;s leads exclusive to one contractor. Check whether your category is currently available.</p>
