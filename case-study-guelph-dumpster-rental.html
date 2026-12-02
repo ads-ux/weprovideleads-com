@@ -463,6 +463,45 @@
   .more-cs-card p { margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.55; }
   @media (max-width: 680px) { .more-cs-grid { grid-template-columns: 1fr; } }
 </style>
+<style>
+  /* ── PHOTO ADDITIONS (illustrative images) ── */
+  picture { display:block; }
+  .photo-fig { margin:0; }
+  .photo-fig img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:var(--radius); }
+  .photo-fig figcaption { font-size:0.8rem; color:var(--muted); margin-top:10px; line-height:1.4; }
+  .hero.has-photo { padding-bottom:84px; }
+  .hero-photo { max-width:940px; margin:-44px auto 0; padding:0 24px; position:relative; }
+  .hero-photo img { box-shadow:0 18px 40px rgba(15,31,92,0.25); }
+  .hero-photo figcaption { text-align:center; }
+  .split { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:48px; align-items:center; }
+  .split .prose { max-width:none; margin:0; }
+  .split .photo-fig img { box-shadow:0 12px 30px rgba(17,24,39,0.14); }
+  .split.flip .photo-fig { order:-1; }
+  .results-photo { max-width:940px; margin:40px auto 0; }
+  .results-photo figcaption { text-align:center; }
+  .result-card { border-top:4px solid var(--blue); box-shadow:0 6px 18px rgba(17,24,39,0.06); }
+  .result-card:nth-child(2) { border-top-color:var(--green); }
+  .result-card:nth-child(2) .result-num { color:var(--green); }
+  .cta-band.cta-photo {
+    position:relative; overflow:hidden; border:0; padding:84px 24px; color:#fff;
+    background:linear-gradient(rgba(10,22,66,0.86), rgba(10,22,66,0.78)), url(/images/case-studies/guelph-dumpster/dropoff-1280.webp) 70% center / cover no-repeat;
+  }
+  .cta-band.cta-photo h2 { color:#fff; }
+  .cta-band.cta-photo p { color:#e5e7eb; }
+  .cta-band.cta-photo .b1 { background:#fff; color:var(--blue); }
+  .cta-band.cta-photo .b1:hover { background:#e0e7ff; }
+  .cta-band.cta-photo .b2 { border-color:rgba(255,255,255,0.55); color:#fff; }
+  .cta-band.cta-photo .b2:hover { border-color:#fff; background:rgba(255,255,255,0.1); }
+  .cta-band.cta-photo .cta-contact { font-size:1rem; margin:22px auto 0; color:#fff; }
+  .cta-band.cta-photo .cta-contact a { white-space:nowrap; color:#bfdbfe; font-weight:700; text-decoration:none; }
+  .cta-band.cta-photo .cta-note { font-size:0.78rem; color:#cbd5e1; margin:26px auto 0; }
+  @media (max-width: 900px) { .split { grid-template-columns:1fr; gap:28px; } .split.flip .photo-fig { order:0; } }
+  @media (max-width: 680px) {
+    .hero.has-photo { padding-bottom:56px; }
+    .hero-photo { margin-top:-24px; padding:0 20px; }
+    .cta-band.cta-photo { padding:60px 20px; background-image:linear-gradient(rgba(10,22,66,0.86), rgba(10,22,66,0.78)), url(/images/case-studies/guelph-dumpster/dropoff-800.webp); }
+  }
+</style>
 </head>
 <body>
 <div class="topbar">
@@ -492,7 +531,7 @@
 <div class="breadcrumb"><a href="/">Home</a><span>&rsaquo;</span><a href="/case-studies">Case Studies</a><span>&rsaquo;</span>Guelph Dumpster Rental</div>
 
 <!-- 1. HERO -->
-<section class="hero">
+<section class="hero has-photo">
   <div class="hero-badge">Case Study &middot; Dumpster Rental &middot; Guelph, Ontario</div>
   <h1>From Zero Online Visibility to About 25 Inquiries a Month</h1>
   <p>See how GuelphDumpsterRental.com went from having no dedicated website or meaningful search visibility to the #1 organic Google result for &ldquo;Guelph dumpster rental&rdquo; and generating roughly one exclusive inquiry a day.</p>
@@ -501,6 +540,12 @@
     <a href="https://guelphdumpsterrental.com" class="btn-outline" target="_blank" rel="noopener noreferrer">Visit GuelphDumpsterRental.com &#8594;</a>
   </div>
 </section>
+
+<!-- PHOTO: hero, illustrative image (generated, not the client's equipment) -->
+<figure class="photo-fig hero-photo">
+  <picture><source type="image/webp" srcset="/images/case-studies/guelph-dumpster/dropoff-800.webp 800w, /images/case-studies/guelph-dumpster/dropoff-1280.webp 1280w" sizes="(max-width: 980px) 100vw, 940px"><img src="/images/case-studies/guelph-dumpster/dropoff-1280.webp" width="1280" height="720" alt="Illustrative image of a roll-off truck tilting a green dumpster onto a residential driveway in front of a brick house on an autumn day." fetchpriority="high" decoding="async"></picture>
+  <figcaption>Illustrative image, not the client&rsquo;s equipment</figcaption>
+</figure>
 
 <!-- 2. RESULTS SUMMARY -->
 <section id="results">
@@ -525,30 +570,46 @@
         <div class="result-sub">Unique callers rose from 14 (Jul 25 &ndash; Aug 23) to 27 (Aug 24 &ndash; Sep 23, 2026)</div>
       </div>
     </div>
+    <figure class="photo-fig results-photo">
+      <picture><source type="image/webp" srcset="/images/case-studies/guelph-dumpster/reno-driveway-800.webp 800w, /images/case-studies/guelph-dumpster/reno-driveway-1280.webp 1280w" sizes="(max-width: 980px) 100vw, 940px"><img src="/images/case-studies/guelph-dumpster/reno-driveway-1280.webp" width="1280" height="720" alt="Illustrative image of a full green dumpster of drywall and lumber debris parked on a driveway beside a home under renovation." loading="lazy" decoding="async"></picture>
+      <figcaption>Illustrative image, not the client&rsquo;s equipment</figcaption>
+    </figure>
   </div>
 </section>
 
 <!-- 3. THE STARTING POINT -->
 <section>
+  <div class="split">
   <div class="prose">
     <h2>The Starting Point</h2>
     <p>When we began working with this local dumpster rental contractor, the business had no dedicated lead-generation website and virtually no visibility in Google for dumpster rental searches in Guelph.</p>
     <p>Without a strong local search presence, the contractor was missing customers who were actively looking for a dumpster rental provider in the area.</p>
   </div>
+  <figure class="photo-fig">
+    <picture><source type="image/webp" srcset="/images/case-studies/guelph-dumpster/loading-800.webp 800w, /images/case-studies/guelph-dumpster/loading-1280.webp 1280w" sizes="(max-width: 900px) 100vw, 540px"><img src="/images/case-studies/guelph-dumpster/loading-1280.webp" width="1280" height="720" alt="Illustrative image of a worker in a high-visibility vest tossing old lumber into a green dumpster at a renovation site." loading="lazy" decoding="async"></picture>
+    <figcaption>Illustrative image, not the client&rsquo;s equipment</figcaption>
+  </figure>
+  </div>
 </section>
 
 <!-- 4. WHAT WE BUILT -->
 <section style="background:var(--bg);">
+  <div class="split flip">
   <div class="prose">
     <h2>A Local Website Designed to Generate Inquiries</h2>
-    <p>WeProvideLeads built and launched GuelphDumpsterRental.com around the service and location customers were already searching for. The site was designed to do one job well: turn local search traffic into booked jobs for a single contractor.</p>
+    <p>WeProvideLeads built and launched GuelphDumpsterRental.com around the service and location customers were already searching for. The site was designed to do one job well: turn local search traffic into inquiries for a single contractor.</p>
     <ul>
       <li>A dedicated local website for dumpster rental in Guelph</li>
-      <li>Clear service and booking information for customers</li>
+      <li>Clear service and pricing information for customers</li>
       <li>Content aligned with local search intent</li>
       <li>Direct inquiries routed to one contractor</li>
       <li>No sharing or reselling of the inquiries</li>
     </ul>
+  </div>
+  <figure class="photo-fig">
+    <picture><source type="image/webp" srcset="/images/case-studies/guelph-dumpster/truck-street-800.webp 800w, /images/case-studies/guelph-dumpster/truck-street-1280.webp 1280w" sizes="(max-width: 900px) 100vw, 540px"><img src="/images/case-studies/guelph-dumpster/truck-street-1280.webp" width="1280" height="720" alt="Illustrative image of a roll-off truck backing down a residential street at sunset while a worker in a high-visibility vest guides it." loading="lazy" decoding="async"></picture>
+    <figcaption>Illustrative image, not the client&rsquo;s equipment</figcaption>
+  </figure>
   </div>
 </section>
 
@@ -609,14 +670,14 @@
         </div>
       </div>
       <div class="proof-card">
-        <img class="proof-img" src="/booking-proof.jpg" alt="An online booking request received through GuelphDumpsterRental.com, with customer name, phone number, and address redacted for privacy" loading="lazy" width="850" height="420">
+        <img class="proof-img" src="/booking-proof.jpg" alt="An online inquiry received through GuelphDumpsterRental.com, with customer name, phone number, and address redacted for privacy" loading="lazy" width="850" height="420">
         <div class="proof-caption">
-          <h3>Actual Booking Example</h3>
-          <p>An actual booking request received through GuelphDumpsterRental.com. Personal details have been redacted for privacy. This single example demonstrates that bookings occur; it is not a measure of monthly volume.</p>
+          <h3>Actual Inquiry Example</h3>
+          <p>An actual inquiry received through GuelphDumpsterRental.com. Personal details have been redacted for privacy. This single example shows the kind of inquiry the site receives; it is not a measure of monthly volume.</p>
         </div>
       </div>
       <div class="proof-card">
-        <img class="proof-img" src="/guelphdumpsterrental-site-proof.jpg" alt="Homepage of GuelphDumpsterRental.com showing the bin rental hero section, phone number, and booking call-to-action" loading="lazy" width="850" height="420">
+        <img class="proof-img" src="/guelphdumpsterrental-site-proof.jpg" alt="Homepage of GuelphDumpsterRental.com showing the bin rental hero section, phone number, and call-to-action" loading="lazy" width="850" height="420">
         <div class="proof-caption">
           <h3>GuelphDumpsterRental.com</h3>
           <p>A look at the live website customers see.</p>
@@ -639,13 +700,15 @@
   </div>
 </section>
 
-<div class="cta-band">
+<div class="cta-band cta-photo">
   <h2>Could Your Trade Be Next?</h2>
   <p>We build and operate local websites that generate contractor inquiries &mdash; your first 5 leads free, then a flat monthly fee keeps that website&rsquo;s leads exclusive to one contractor. Check whether your category is currently available.</p>
   <div class="btns">
     <a href="/#contact" class="b1">Get My 5 Free Leads</a>
     <a href="/case-studies" class="b2">More Case Studies</a>
   </div>
+  <p class="cta-contact">First 5 leads free. No setup fee, no contract. Call or text Mark at <a href="tel:+12268875522">(226) 887-5522</a>.</p>
+  <p class="cta-note">Background image: illustrative, not the client&rsquo;s equipment.</p>
 </div>
 
 </main>
