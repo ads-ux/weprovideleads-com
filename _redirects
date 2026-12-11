@@ -1,3 +1,20 @@
+# Directory-alternative URLs (SEO audit item 2)
+/bark-alternative  /homestars-alternative  301!
+/bark-alternative/  /homestars-alternative  301!
+/bark-alternative.html  /homestars-alternative  301!
+/angi-alternative  /homestars-alternative  301!
+/angi-alternative/  /homestars-alternative  301!
+/angi-alternative.html  /homestars-alternative  301!
+/thumbtack-alternative  /homestars-alternative  301!
+/thumbtack-alternative/  /homestars-alternative  301!
+/thumbtack-alternative.html  /homestars-alternative  301!
+
+# Old snow image paths (moved so the case-study folder does not collide with the pretty URL)
+/case-study-snow-removal/img/*  /images/case-studies/snow-removal/:splat  301!
+
+# Pretty URL alias
+/case-study-snow-removal.html  /case-study-snow-removal  301!
+
 # 2026-11-06: trade/city lead pages and /all-locations retired. Every old URL goes to the homepage trade & area check.
 /air-conditioning-leads-guelph  /#availability  301!
 /air-conditioning-leads-guelph.html  /#availability  301!
@@ -29,8 +46,6 @@
 /basement-waterproofing-leads.html  /#availability  301!
 /basement-waterproofing-leads-guelph  /#availability  301!
 /basement-waterproofing-leads-guelph.html  /#availability  301!
-/bathroom-renovation-leads  /#availability  301!
-/bathroom-renovation-leads.html  /#availability  301!
 /bathroom-renovation-leads-cambridge  /#availability  301!
 /bathroom-renovation-leads-cambridge.html  /#availability  301!
 /bathroom-renovation-leads-guelph  /#availability  301!
@@ -43,8 +58,6 @@
 /carpet-cleaning-leads.html  /#availability  301!
 /carpet-cleaning-leads-guelph  /#availability  301!
 /carpet-cleaning-leads-guelph.html  /#availability  301!
-/commercial-cleaning-leads  /#availability  301!
-/commercial-cleaning-leads.html  /#availability  301!
 /commercial-cleaning-leads-burlington  /#availability  301!
 /commercial-cleaning-leads-burlington.html  /#availability  301!
 /commercial-cleaning-leads-guelph  /#availability  301!
@@ -79,8 +92,6 @@
 /duct-cleaning-leads.html  /#availability  301!
 /duct-cleaning-leads-guelph  /#availability  301!
 /duct-cleaning-leads-guelph.html  /#availability  301!
-/dumpster-rental-leads  /#availability  301!
-/dumpster-rental-leads.html  /#availability  301!
 /dumpster-rental-leads-barrie  /#availability  301!
 /dumpster-rental-leads-barrie.html  /#availability  301!
 /dumpster-rental-leads-brantford  /#availability  301!
@@ -131,8 +142,6 @@
 /fire-alarm-leads.html  /#availability  301!
 /fire-alarm-leads-guelph  /#availability  301!
 /fire-alarm-leads-guelph.html  /#availability  301!
-/foundation-repair-leads  /#availability  301!
-/foundation-repair-leads.html  /#availability  301!
 /foundation-repair-leads-guelph  /#availability  301!
 /foundation-repair-leads-guelph.html  /#availability  301!
 /furnace-installation-leads-guelph  /#availability  301!
@@ -173,8 +182,6 @@
 /hvac-leads-cambridge.html  /#availability  301!
 /hvac-leads-guelph  /#availability  301!
 /hvac-leads-guelph.html  /#availability  301!
-/hydrovac-leads  /#availability  301!
-/hydrovac-leads.html  /#availability  301!
 /hydrovac-leads-guelph  /#availability  301!
 /hydrovac-leads-guelph.html  /#availability  301!
 /insulation-leads-guelph  /#availability  301!
@@ -183,8 +190,6 @@
 /interlock-cleaning-leads.html  /#availability  301!
 /interlock-cleaning-leads-kwc  /#availability  301!
 /interlock-cleaning-leads-kwc.html  /#availability  301!
-/interlocking-leads  /#availability  301!
-/interlocking-leads.html  /#availability  301!
 /interlocking-leads-guelph  /#availability  301!
 /interlocking-leads-guelph.html  /#availability  301!
 /junk-removal-leads  /#availability  301!
@@ -203,8 +208,6 @@
 /lawn-care-leads.html  /#availability  301!
 /lawn-care-leads-guelph  /#availability  301!
 /lawn-care-leads-guelph.html  /#availability  301!
-/locksmith-leads  /#availability  301!
-/locksmith-leads.html  /#availability  301!
 /locksmith-leads-guelph  /#availability  301!
 /locksmith-leads-guelph.html  /#availability  301!
 /luxury-home-building-leads-guelph  /#availability  301!
@@ -215,8 +218,6 @@
 /metal-fabrication-leads-hamilton.html  /#availability  301!
 /metal-fabrication-leads-niagara  /#availability  301!
 /metal-fabrication-leads-niagara.html  /#availability  301!
-/mold-removal-leads  /#availability  301!
-/mold-removal-leads.html  /#availability  301!
 /mold-removal-leads-belleville  /#availability  301!
 /mold-removal-leads-belleville.html  /#availability  301!
 /mold-removal-leads-brantford  /#availability  301!
@@ -231,14 +232,10 @@
 /mold-removal-leads-kitchener.html  /#availability  301!
 /mold-removal-leads-waterloo  /#availability  301!
 /mold-removal-leads-waterloo.html  /#availability  301!
-/moving-leads  /#availability  301!
-/moving-leads.html  /#availability  301!
 /moving-leads-guelph  /#availability  301!
 /moving-leads-guelph.html  /#availability  301!
 /painting-leads-guelph  /#availability  301!
 /painting-leads-guelph.html  /#availability  301!
-/pest-control-leads  /#availability  301!
-/pest-control-leads.html  /#availability  301!
 /pest-control-leads-guelph  /#availability  301!
 /pest-control-leads-guelph.html  /#availability  301!
 /plumbing-leads  /#availability  301!
@@ -307,3 +304,15 @@
 /window-replacement-leads-guelph.html  /#availability  301!
 /windows-leads-waterloo  /#availability  301!
 /windows-leads-waterloo.html  /#availability  301!
+
+# Rebuilt trade pages: send the .html alias to the pretty URL
+/commercial-cleaning-leads.html  /commercial-cleaning-leads  301!
+/pest-control-leads.html  /pest-control-leads  301!
+/interlocking-leads.html  /interlocking-leads  301!
+/mold-removal-leads.html  /mold-removal-leads  301!
+/moving-leads.html  /moving-leads  301!
+/dumpster-rental-leads.html  /dumpster-rental-leads  301!
+/bathroom-renovation-leads.html  /bathroom-renovation-leads  301!
+/foundation-repair-leads.html  /foundation-repair-leads  301!
+/hydrovac-leads.html  /hydrovac-leads  301!
+/locksmith-leads.html  /locksmith-leads  301!
