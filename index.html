@@ -37,26 +37,13 @@
 <link rel="apple-touch-icon" href="/favicon.png">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 
-<!-- SCHEMA: Press coverage -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "NewsArticle",
-  "headline": "Guelph startup helps find leads for trade industry",
-  "url": "https://www.guelphtoday.com/local-news/guelph-startup-helps-find-leads-for-trade-industry-13031879",
-  "datePublished": "2026-11-19",
-  "author": {"@type": "Person", "name": "Mark Pare"},
-  "publisher": {"@type": "NewsMediaOrganization", "name": "GuelphToday", "url": "https://www.guelphtoday.com"},
-  "about": {"@type": "LocalBusiness", "name": "WeProvideLeads", "url": "https://weprovideleads.com"},
-  "mentions": {"@type": "Person", "name": "Mark Hurson", "jobTitle": "Founder"}
-}
-</script>
 <!-- SCHEMA: LocalBusiness -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "WeProvideLeads",
+  "legalName": "Messley Inc.",
   "url": "https://weprovideleads.com",
   "logo": {
     "@type": "ImageObject",
@@ -158,7 +145,24 @@
     "Windows",
     "Eavestroughs",
     "Metal fabrication",
-    "Auto repair"
+    "Auto repair",
+    "Handyman",
+    "Home additions",
+    "Flooring",
+    "Driveway sealing",
+    "Polymeric sand",
+    "Drain service",
+    "Dryer vent cleaning",
+    "Water treatment",
+    "Wildlife removal",
+    "Security cameras",
+    "Car detailing",
+    "Appliance installation",
+    "Landscaping",
+    "Property maintenance",
+    "Moving box & bin rental",
+    "Airport limo & chauffeur",
+    "Real estate & rental properties"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -286,7 +290,7 @@
       "name": "What trades and areas do you work in?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Almost any trade customers search for: renovation, roofing, plumbing, electrical, HVAC, mold removal, waterproofing, cleaning, landscaping, snow removal, Christmas lights and more. Our current network is centred on Guelph, Kitchener, Waterloo and Cambridge, Ontario, and we build new websites for contractors anywhere in Canada and beyond."
+        "text": "Almost any trade customers search for: renovation, roofing, plumbing, electrical, HVAC, mold removal, waterproofing, cleaning, landscaping, snow removal, Christmas lights, handyman, home additions, flooring, driveway sealing, polymeric sand, drain service, dryer vent cleaning, water treatment, wildlife removal, security cameras, car detailing, appliance installation, property maintenance, moving box and bin rental, airport limo and chauffeur, real estate and rental properties, and more. Our current network is centred on Guelph, Kitchener, Waterloo and Cambridge, Ontario, and we build new websites for contractors anywhere in Canada and beyond."
       }
     }
   ]
@@ -1105,6 +1109,23 @@
   .case-preview-external { font-size: 0.86rem; font-weight: 600; color: var(--muted); text-decoration: none; }
   .case-preview-external:hover { color: var(--blue); text-decoration: underline; }
 
+  /* Case studies cards — same pattern as /case-studies */
+  .cs-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:28px; margin: 0 0 28px; }
+  .cs-card { background:var(--white); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column; text-decoration:none; color:inherit; transition:box-shadow .2s, transform .2s; }
+  .cs-card:hover { box-shadow:0 12px 30px rgba(17,24,39,0.12); transform:translateY(-2px); }
+  .cs-card img { display:block; width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; object-position:top; border-bottom:1px solid var(--border); }
+  .cs-body { padding:22px 24px 26px; display:flex; flex-direction:column; gap:10px; flex:1; }
+  .cs-tag { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.6px; color:var(--blue); }
+  .cs-body h3 { font-size:1.3rem; text-align:left; margin:0; font-weight:800; color:var(--dark); line-height:1.25; }
+  .cs-body p { font-size:0.95rem; color:var(--muted); line-height:1.6; margin:0; }
+  .cs-stats { display:flex; gap:22px; flex-wrap:wrap; margin-top:4px; }
+  .cs-stats div { font-size:0.8rem; color:var(--muted); }
+  .cs-stats strong { display:block; font-size:1.5rem; color:var(--dark); font-weight:800; line-height:1.1; }
+  .cs-more { margin-top:auto; padding-top:8px; font-weight:700; color:var(--blue); }
+  .cs-all { margin: 0 0 36px; font-weight:700; }
+  .cs-all a { color:var(--blue); text-decoration:none; }
+  .cs-all a:hover { text-decoration:underline; }
+
   /* HERO TRUST STRIP (inside hero, compact) */
   .hero-reassure { font-size: 0.85rem; color: rgba(255,255,255,0.7); margin-top: -36px; margin-bottom: 40px; }
   @media (max-width: 680px) { .hero-reassure { margin-top: -24px; margin-bottom: 20px; font-size: 0.8rem; } }
@@ -1412,12 +1433,12 @@ document.addEventListener('click', function (e) {
 
 
     <div class="tr-grid" aria-label="Trades we build lead websites for">
-      <div class="tr-group"><h3>Renovation &amp; building</h3><ul><li>General contracting</li><li>Home renovation</li><li>Basement renovation</li><li>Kitchen renovation</li><li>Bathroom renovation</li><li>Custom &amp; luxury homes</li><li>Drywall</li><li>Painting</li><li>Insulation</li><li>Decks</li><li>Concrete</li><li>Epoxy flooring</li></ul></div>
-      <div class="tr-group"><h3>Exterior &amp; property</h3><ul><li>Roofing</li><li>Eavestroughs &amp; gutters</li><li>Siding</li><li>Windows</li><li>Fencing</li><li>Interlocking &amp; hardscaping</li><li>Excavation</li><li>Hydrovac</li><li>Tree service</li><li>Lawn care</li><li>Snow removal</li><li>Christmas light installation</li></ul></div>
-      <div class="tr-group"><h3>Mechanical &amp; repair</h3><ul><li>Plumbing</li><li>Electrical</li><li>HVAC</li><li>Furnaces &amp; heating</li><li>Air conditioning</li><li>Gas fitting</li><li>Fire alarms</li><li>Garage doors</li><li>Appliance repair</li><li>Locksmith</li><li>Metal fabrication</li><li>Auto repair</li></ul></div>
-      <div class="tr-group"><h3>Cleaning &amp; restoration</h3><ul><li>Mold removal</li><li>Basement waterproofing</li><li>Water damage</li><li>Foundation repair</li><li>Pest control</li><li>Commercial cleaning</li><li>House cleaning</li><li>Carpet cleaning</li><li>Window cleaning</li><li>Power washing</li><li>Duct cleaning</li><li>Junk removal &amp; dumpster rental</li></ul></div>
+      <div class="tr-group"><h3>Renovation &amp; building</h3><ul><li>General contracting</li><li>Home renovation</li><li>Basement renovation</li><li>Kitchen renovation</li><li>Bathroom renovation</li><li>Custom &amp; luxury homes</li><li>Drywall</li><li>Painting</li><li>Insulation</li><li>Decks</li><li>Concrete</li><li>Epoxy flooring</li><li>Handyman</li><li>Home additions</li><li>Flooring</li></ul></div>
+      <div class="tr-group"><h3>Exterior &amp; property</h3><ul><li>Roofing</li><li>Eavestroughs &amp; gutters</li><li>Siding</li><li>Windows</li><li>Fencing</li><li>Interlocking &amp; hardscaping</li><li>Excavation</li><li>Hydrovac</li><li>Tree service</li><li>Lawn care</li><li>Snow removal</li><li>Christmas light installation</li><li>Driveway sealing</li><li>Polymeric sand</li><li>Landscaping</li><li>Property maintenance</li><li>Real estate &amp; rental properties</li></ul></div>
+      <div class="tr-group"><h3>Mechanical &amp; repair</h3><ul><li>Plumbing</li><li>Electrical</li><li>HVAC</li><li>Furnaces &amp; heating</li><li>Air conditioning</li><li>Gas fitting</li><li>Fire alarms</li><li>Garage doors</li><li>Appliance repair</li><li>Locksmith</li><li>Metal fabrication</li><li>Auto repair</li><li>Drain service</li><li>Water treatment</li><li>Security cameras</li><li>Appliance installation</li><li>Airport limo &amp; chauffeur</li></ul></div>
+      <div class="tr-group"><h3>Cleaning &amp; restoration</h3><ul><li>Mold removal</li><li>Basement waterproofing</li><li>Water damage</li><li>Foundation repair</li><li>Pest control</li><li>Commercial cleaning</li><li>House cleaning</li><li>Carpet cleaning</li><li>Window cleaning</li><li>Power washing</li><li>Duct cleaning</li><li>Junk removal &amp; dumpster rental</li><li>Dryer vent cleaning</li><li>Wildlife removal</li><li>Car detailing</li><li>Moving box &amp; bin rental</li></ul></div>
     </div>
-    <p class="tr-more">Don&rsquo;t see yours? Movers, chauffeurs, insurance, real estate and more. If customers search for it, we can build it.</p>
+    <p class="tr-more">Don&rsquo;t see yours? Movers, insurance and more. If customers search for it, we can build it.</p>
 
     <a href="#contact" class="avail-cta">Tell us your trade and town &#8594;</a>
 
@@ -1427,33 +1448,42 @@ document.addEventListener('click', function (e) {
 <!-- VERIFIED CONTRACTOR RESULT -->
 <section id="case-study-preview" style="background:var(--bg);">
   <div class="section-inner">
-    <div class="case-preview">
-      <div class="case-preview-inner">
-        <div class="case-preview-main">
-          <div class="case-preview-label">Contractor Result</div>
-          <h2>About 25 inquiries in 30 days from one local website</h2>
-          <p>GuelphDumpsterRental.com sends its inquiries to one dumpster rental contractor. From August 24 to September 23, 2026 it produced about 25 inquiries: calls, texts and form requests, counted from the site&rsquo;s call log and form submissions. These are inquiries, not booked jobs.</p>
-          <div class="case-preview-links">
-            <a href="/case-study-guelph-dumpster-rental" class="case-preview-cta">Read the Case Study &#8594;</a>
-            <a href="https://guelphdumpsterrental.com" class="case-preview-external" target="_blank" rel="noopener noreferrer">Visit GuelphDumpsterRental.com &#8599;</a>
-          </div>
+    <div class="section-label">Case Studies</div>
+    <h2>Real Contractors. Real Numbers.</h2>
+    <p class="section-sub">What our local websites actually sent to the contractors we work with: how many enquiries, from where, and what we built to get them. Enquiries, not guesses.</p>
+    <div class="cs-grid">
+      <a class="cs-card" href="/case-study-jd-home-solutions">
+        <picture><source srcset="/images/case-studies/jd-home-solutions/permanent-lighting-gable.webp" type="image/webp"><img src="/images/case-studies/jd-home-solutions/permanent-lighting-gable.jpg" alt="Permanent LED lighting on a brick home installed by JD Home Solutions" width="900" height="600"></picture>
+        <div class="cs-body">
+          <span class="cs-tag">Lighting &amp; Exterior Cleaning &middot; Simcoe County</span>
+          <h3>JD Home Solutions: 44 Leads in 10 Weeks</h3>
+          <p>A Barrie-area contractor went from one website to six lead sources, with four Christmas light sites launched in time for the season.</p>
+          <div class="cs-stats"><div><strong>44</strong>leads sent</div><div><strong>31</strong>in November</div><div><strong>6</strong>websites</div></div>
+          <span class="cs-more">Read the case study &#8594;</span>
         </div>
-        <div class="case-preview-stats">
-          <div>
-            <div class="case-preview-stat-num">~25</div>
-            <div class="case-preview-stat-label">Inquiries in 30 days (Aug 24 &ndash; Sep 23, 2026)</div>
-          </div>
-          <div>
-            <div class="case-preview-stat-num">#1</div>
-            <div class="case-preview-stat-label">Organic Google result for &ldquo;Guelph dumpster rental&rdquo; (snapshot, July 28, 2026)</div>
-          </div>
-          <div>
-            <div class="case-preview-stat-num">1</div>
-            <div class="case-preview-stat-label">Contractor receiving the site&rsquo;s inquiries</div>
-          </div>
+      </a>
+      <a class="cs-card" href="/case-study-guelph-dumpster-rental">
+        <img src="/images/case-studies/guelph-dumpster/dropoff-1280.webp" alt="Illustrative image of a roll-off truck tilting a green dumpster onto a residential driveway in front of a brick house on an autumn day." width="1280" height="720" loading="lazy">
+        <div class="cs-body">
+          <span class="cs-tag">Dumpster Rental &middot; Guelph</span>
+          <h3>Guelph Dumpster Rental: Zero to About 25 Inquiries a Month</h3>
+          <p>From no dedicated website to the #1 organic Google result for &ldquo;Guelph dumpster rental&rdquo; and roughly one exclusive inquiry a day.</p>
+          <div class="cs-stats"><div><strong>#1</strong>on Google</div><div><strong>~25</strong>inquiries a month</div></div>
+          <span class="cs-more">Read the case study &#8594;</span>
         </div>
-      </div>
+      </a>
+      <a class="cs-card" href="/case-study-snow-removal">
+        <img src="/images/case-studies/snow-removal/hero-truck-snowplow.webp" alt="Stock photo of a truck with a front-mounted snow plow blade clearing a snowy road during a winter storm." width="1600" height="1066" loading="lazy">
+        <div class="cs-body">
+          <span class="cs-tag">Snow Removal &middot; Guelph, Kitchener, Waterloo &amp; Cambridge</span>
+          <h3>30 Snow Removal Inquiries in 60 Days</h3>
+          <p>From October 1 to November 30, 2026, our local snow websites in Guelph, Kitchener, Waterloo and Cambridge produced 30 unique quote requests.</p>
+          <div class="cs-stats"><div><strong>30</strong>form inquiries</div><div><strong>16</strong>in November</div><div><strong>5</strong>websites</div></div>
+          <span class="cs-more">Read the case study &#8594;</span>
+        </div>
+      </a>
     </div>
+    <p class="cs-all"><a href="/case-studies">See all case studies &#8594;</a></p>
     <div class="mini-quotes">
       <figure class="mini-quote">
         <blockquote>&ldquo;The Christmas lights leads started coming in almost instantly, and they&rsquo;ve been quality enquiries from people actually looking to book. It&rsquo;s made a real difference in filling our schedule.&rdquo;</blockquote>
@@ -1465,7 +1495,7 @@ document.addEventListener('click', function (e) {
       </figure>
       <figure class="mini-quote">
         <blockquote>&ldquo;It&rsquo;s been a great experience working with Mark. He keeps the leads coming in!&rdquo;</blockquote>
-        <figcaption>Joe, Mold Removal Contractor</figcaption>
+        <figcaption>Joe, Royal Mould Services</figcaption>
       </figure>
     </div>
     <p class="tp-link"><a href="https://www.trustpilot.com/review/weprovideleads.com" target="_blank" rel="noopener">See what contractors say about us on Trustpilot &#8594;</a></p>
@@ -1558,7 +1588,7 @@ document.addEventListener('click', function (e) {
       </div>
       <div class="faq-item">
         <h3>What trades and areas do you work in?</h3>
-        <p>Almost any trade customers search for: renovation, roofing, plumbing, electrical, HVAC, mold removal, waterproofing, cleaning, landscaping, snow removal, Christmas lights and more. Our current network is centred on Guelph, Kitchener, Waterloo and Cambridge, Ontario, and we build new websites for contractors anywhere in Canada and beyond.</p>
+        <p>Almost any trade customers search for: renovation, roofing, plumbing, electrical, HVAC, mold removal, waterproofing, cleaning, landscaping, snow removal, Christmas lights, handyman, home additions, flooring, driveway sealing, polymeric sand, drain service, dryer vent cleaning, water treatment, wildlife removal, security cameras, car detailing, appliance installation, property maintenance, moving box and bin rental, airport limo and chauffeur, real estate and rental properties, and more. Our current network is centred on Guelph, Kitchener, Waterloo and Cambridge, Ontario, and we build new websites for contractors anywhere in Canada and beyond.</p>
       </div>
     </div>
   </div>
@@ -1617,18 +1647,22 @@ document.addEventListener('click', function (e) {
           <select id="ftrade" name="trade" required aria-describedby="ftrade-error">
             <option value="">Select your trade&hellip;</option>
             <option>Air Conditioning</option>
+            <option>Airport Limo &amp; Chauffeur</option>
             <option>Appliance Installation</option>
             <option>Appliance Repair</option>
             <option>Auto Repair</option>
             <option>Basement Renovation</option>
             <option>Basement Waterproofing</option>
             <option>Bathroom Renovation</option>
+            <option>Car Detailing</option>
             <option>Carpet Cleaning</option>
             <option>Commercial Cleaning</option>
             <option>Concrete</option>
             <option>Custom &amp; Luxury Home Building</option>
             <option>Deck Building</option>
+            <option>Drain Service</option>
             <option>Driveway Sealing</option>
+            <option>Dryer Vent Cleaning</option>
             <option>Drywalling</option>
             <option>Duct Cleaning</option>
             <option>Dumpster Rental</option>
@@ -1638,6 +1672,7 @@ document.addEventListener('click', function (e) {
             <option>Excavation</option>
             <option>Fencing</option>
             <option>Fire Alarm</option>
+            <option>Flooring</option>
             <option>Foundation Repair</option>
             <option>Furnace Installation</option>
             <option>Garage Door</option>
@@ -1645,6 +1680,7 @@ document.addEventListener('click', function (e) {
             <option>General Contractor</option>
             <option>Handyman</option>
             <option>Heating &amp; Cooling</option>
+            <option>Home Additions</option>
             <option>House Cleaning</option>
             <option>House &amp; Siding Soft Washing</option>
             <option>HVAC &amp; Air Conditioning</option>
@@ -1654,21 +1690,29 @@ document.addEventListener('click', function (e) {
             <option>Interlocking &amp; Hardscaping</option>
             <option>Junk Removal</option>
             <option>Kitchen Renovation</option>
+            <option>Landscaping</option>
             <option>Lawn Care</option>
             <option>Locksmith</option>
             <option>Metal Fabrication</option>
             <option>Mold Removal</option>
             <option>Moving</option>
+            <option>Moving Box &amp; Bin Rental</option>
             <option>Painting</option>
             <option>Pest Control</option>
             <option>Plumbing</option>
+            <option>Polymeric Sand</option>
             <option>Power Washing</option>
+            <option>Property Maintenance</option>
+            <option>Real Estate &amp; Rental Properties</option>
             <option>Roof &amp; Gutter Cleaning</option>
             <option>Roofing</option>
+            <option>Security Cameras</option>
             <option>Siding</option>
             <option>Snow Removal</option>
             <option>Tree Service</option>
             <option>Water Damage Restoration</option>
+            <option>Water Treatment</option>
+            <option>Wildlife Removal</option>
             <option>Window Cleaning</option>
             <option>Window Replacement</option>
             <option value="Other">Other &mdash; trade not listed</option>
