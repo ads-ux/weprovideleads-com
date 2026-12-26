@@ -14,6 +14,8 @@
 
 # Pretty URL alias
 /case-study-snow-removal.html  /case-study-snow-removal  301!
+/available-sites.html  /available-sites  301!
+/thank-you-available-sites.html  /thank-you-available-sites  301!
 
 # 2026-11-06: trade/city lead pages and /all-locations retired. Every old URL goes to the homepage trade & area check.
 /air-conditioning-leads-guelph  /#availability  301!
