@@ -161,9 +161,7 @@
     "Appliance installation",
     "Landscaping",
     "Property maintenance",
-    "Moving box & bin rental",
-    "Airport limo & chauffeur",
-    "Real estate & rental properties"
+    "Moving box & bin rental"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -224,14 +222,6 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What’s the difference between the two options?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "With exclusive leads, we own and run the website and its inquiries go to your business for a flat monthly fee. With ownership, we build a website for your trade and service area and transfer it to you for an upfront price. Both are separate lead-generation websites, not a redesign of your current business website."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "What counts as a lead?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -243,31 +233,7 @@
       "name": "Are the leads exclusive to me?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. During your 5 free leads and for as long as you’re current on the monthly fee, every lead from the website you rent goes to you only. We offer a website’s free trial to one business at a time. Exclusivity covers that website, not other websites we run in the same trade or area."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What happens after the 5 free leads?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We confirm your flat monthly fee in writing. It starts at $200 a month, plus HST, depending on your trade and area. You’re only billed if you confirm you want to continue. There’s no long-term contract: you can cancel any time, and the current month isn’t refunded."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much do exclusive leads cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Your first 5 leads are free. After that it’s a flat monthly fee from $200 a month, plus HST, depending on your trade and area. No setup fee, no per-lead charge, no percentage of the job, and no long-term contract."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What does owning a website cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "One upfront price to us: $1,500 for one website, $1,250 each for 3, or $1,000 each for 5 (CAD, plus HST). After handover, you pay your own domain renewal and any hosting or phone costs directly to those providers. Ongoing updates and support aren’t included in that price; they’re available as a paid option, quoted separately."
+        "text": "Yes. Every call and form from the website you rent goes only to your business. See our Terms of Service for the full details."
       }
     },
     {
@@ -283,7 +249,7 @@
       "name": "How is this different from HomeStars or Thumbtack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Those platforms can send the same lead to several contractors at once. Each of our rented websites sends its inquiries to one business, or you own the website outright."
+        "text": "Those platforms can send the same lead to several contractors at once. Each of our rented websites sends its inquiries to one business, or you own the website outright. See the full comparison."
       }
     },
     {
@@ -291,7 +257,7 @@
       "name": "What trades and areas do you work in?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Almost any trade customers search for: renovation, roofing, plumbing, electrical, HVAC, mold removal, waterproofing, cleaning, landscaping, snow removal, Christmas lights, handyman, home additions, flooring, driveway sealing, polymeric sand, drain service, dryer vent cleaning, water treatment, wildlife removal, security cameras, car detailing, appliance installation, property maintenance, moving box and bin rental, airport limo and chauffeur, real estate and rental properties, and more. Our current network is centred on Guelph, Kitchener, Waterloo and Cambridge, Ontario, and we build new websites for contractors anywhere in Canada and beyond."
+        "text": "We work with home-service trades such as plumbing, electrical, HVAC, roofing, renovation, mold removal, waterproofing, landscaping, snow removal, cleaning, fencing, tree service, and junk removal. Don’t see yours? Ask us. Our current network is centred on Guelph, Kitchener, Waterloo and Cambridge, Ontario, and we build new websites for contractors anywhere in Canada and beyond."
       }
     }
   ]
@@ -634,6 +600,13 @@
   .tr-group li a:hover { color: var(--blue); text-decoration-color: var(--blue); }
   .tr-group li::before { content: ""; position: absolute; left: 0; top: 11px; width: 6px; height: 6px; border-radius: 50%; background: var(--blue); }
   .tr-more { font-size: 0.95rem; color: var(--mid); margin: 0 0 18px; }
+  .core-trades { list-style: none; margin: 8px 0 18px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .core-trades li { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px 14px 32px; position: relative; font-size: 0.95rem; color: var(--dark); font-weight: 600; }
+  .core-trades li a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+  .core-trades li a:hover { color: var(--blue); text-decoration-color: var(--blue); }
+  .core-trades li::before { content: ""; position: absolute; left: 14px; top: 20px; width: 6px; height: 6px; border-radius: 50%; background: var(--blue); }
+  @media (max-width: 900px) { .core-trades { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .core-trades { grid-template-columns: 1fr; } }
   @media (max-width: 900px) { .tr-grid { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 520px) { .tr-grid { grid-template-columns: 1fr; } }
   .verticals-grid {
@@ -1275,6 +1248,8 @@
   .cmp > div { display: grid; grid-template-columns: 150px 1fr; gap: 12px; padding: 11px 0; border-top: 1px solid var(--border); }
   .cmp dt { font-size: 0.86rem; font-weight: 700; color: var(--dark); }
   .cmp dd { margin: 0; font-size: 0.93rem; color: var(--mid); line-height: 1.55; }
+  .cmp dd a { color: var(--blue); font-weight: 600; text-decoration: none; }
+  .cmp dd a:hover { text-decoration: underline; }
   @media (max-width: 420px) { .cmp > div { grid-template-columns: 1fr; gap: 2px; } }
   .cmp-foot { text-align: center; margin-top: 22px; color: var(--muted); font-size: 0.95rem; }
   .cmp-foot a { color: var(--blue); font-weight: 600; text-decoration: none; }
@@ -1327,11 +1302,11 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-badge">For contractors and service businesses</div>
-  <h1>Exclusive leads for contractors, from websites that rank on Google.</h1>
-  <p>Every call and inquiry from one of our local websites goes to you and nobody else, for a flat monthly fee. Or have us build a lead website you own.</p>
+  <h1>Get 5 free exclusive leads for your trade.</h1>
+  <p>Every call and inquiry from one of our local websites goes to you and nobody else, for a flat monthly fee.</p>
   <div class="hero-btns">
     <a href="#contact" class="btn-primary" data-service="rent">Get My 5 Free Leads &#8594;</a>
-    <a href="#options" class="btn-outline">Compare the Two Options</a>
+    <a href="#how" class="btn-outline">See How It Works</a>
   </div>
   <p class="hero-reassure">Prefer to talk? Call <a href="tel:+12268875522" style="color:inherit;font-weight:700">(226) 887-5522</a>. We&rsquo;ll confirm what&rsquo;s available for your trade and area within one business day.</p>
 </section>
@@ -1431,17 +1406,24 @@ document.addEventListener('click', function (e) {
 <section id="verticals">
   <div class="section-inner">
     <div class="section-label">Trades We Work With</div>
-    <h2 id="availability" style="scroll-margin-top:90px">Any trade. Any town.</h2>
-    <p class="section-sub">We can build a lead website for almost any trade, in any town, across Canada and beyond. If we already run one for your trade and area, you can start getting its leads. If not, we&rsquo;ll build one, for you to rent or to own. Tell us what you do and where, and we&rsquo;ll reply within one business day.</p>
+    <h2 id="availability" style="scroll-margin-top:90px">Home-service trades we work with</h2>
+    <p class="section-sub">We build lead websites for core home-service trades, in towns across Canada and beyond. If we already run one for your trade and area, you can start getting its leads. If not, we&rsquo;ll build one, for you to rent or to own. Tell us what you do and where, and we&rsquo;ll reply within one business day.</p>
 
-
-    <div class="tr-grid" aria-label="Trades we build lead websites for">
-      <div class="tr-group"><h3>Renovation &amp; building</h3><ul><li>General contracting</li><li>Home renovation</li><li>Basement renovation</li><li>Kitchen renovation</li><li><a href="/bathroom-renovation-leads">Bathroom renovation</a></li><li>Custom &amp; luxury homes</li><li>Drywall</li><li>Painting</li><li>Insulation</li><li>Decks</li><li>Concrete</li><li>Epoxy flooring</li><li>Handyman</li><li>Home additions</li><li>Flooring</li></ul></div>
-      <div class="tr-group"><h3>Exterior &amp; property</h3><ul><li>Roofing</li><li>Eavestroughs &amp; gutters</li><li>Siding</li><li>Windows</li><li>Fencing</li><li><a href="/interlocking-leads">Interlocking &amp; hardscaping</a></li><li>Excavation</li><li><a href="/hydrovac-leads">Hydrovac</a></li><li>Tree service</li><li>Lawn care</li><li>Snow removal</li><li>Christmas light installation</li><li>Driveway sealing</li><li>Polymeric sand</li><li>Landscaping</li><li>Property maintenance</li><li>Real estate &amp; rental properties</li></ul></div>
-      <div class="tr-group"><h3>Mechanical &amp; repair</h3><ul><li>Plumbing</li><li>Electrical</li><li>HVAC</li><li>Furnaces &amp; heating</li><li>Air conditioning</li><li>Gas fitting</li><li>Fire alarms</li><li>Garage doors</li><li>Appliance repair</li><li><a href="/locksmith-leads">Locksmith</a></li><li>Metal fabrication</li><li>Auto repair</li><li>Drain service</li><li>Water treatment</li><li>Security cameras</li><li>Appliance installation</li><li>Airport limo &amp; chauffeur</li></ul></div>
-      <div class="tr-group"><h3>Cleaning &amp; restoration</h3><ul><li><a href="/mold-removal-leads">Mold removal</a></li><li>Basement waterproofing</li><li>Water damage</li><li><a href="/foundation-repair-leads">Foundation repair</a></li><li><a href="/pest-control-leads">Pest control</a></li><li><a href="/commercial-cleaning-leads">Commercial cleaning</a></li><li>House cleaning</li><li>Carpet cleaning</li><li>Window cleaning</li><li>Power washing</li><li>Duct cleaning</li><li>Junk removal &amp; <a href="/dumpster-rental-leads">dumpster rental</a></li><li>Dryer vent cleaning</li><li>Wildlife removal</li><li>Car detailing</li><li><a href="/moving-leads">Moving</a></li><li>Moving box &amp; bin rental</li></ul></div>
-    </div>
-    <p class="tr-more">Don&rsquo;t see yours? Movers, insurance and more. If customers search for it, we can build it.</p>
+    <ul class="core-trades" aria-label="Core home-service trades we build lead websites for">
+      <li>Plumbing</li>
+      <li>Electrical</li>
+      <li>HVAC</li>
+      <li>Roofing</li>
+      <li>Renovation</li>
+      <li><a href="/mold-removal-leads">Mold removal</a></li>
+      <li>Waterproofing</li>
+      <li>Landscaping</li>
+      <li>Snow removal</li>
+      <li>Cleaning</li>
+      <li>Fencing</li>
+      <li>Tree service &amp; junk removal</li>
+    </ul>
+    <p class="tr-more">Don&rsquo;t see yours? Ask us.</p>
 
     <a href="#contact" class="avail-cta">Tell us your trade and town &#8594;</a>
 
@@ -1453,7 +1435,7 @@ document.addEventListener('click', function (e) {
   <div class="section-inner">
     <div class="section-label">Case Studies</div>
     <h2>Real Contractors. Real Numbers.</h2>
-    <p class="section-sub">What our local websites actually sent to the contractors we work with: how many enquiries, from where, and what we built to get them. Enquiries, not guesses.</p>
+    <p class="section-sub">What our local websites actually sent to the contractors we work with: how many inquiries, from where, and what we built to get them. Inquiries, not guesses.</p>
     <div class="cs-grid">
       <a class="cs-card" href="/case-study-jd-home-solutions">
         <picture><source srcset="/images/case-studies/jd-home-solutions/permanent-lighting-gable.webp" type="image/webp"><img src="/images/case-studies/jd-home-solutions/permanent-lighting-gable.jpg" alt="Permanent LED lighting on a brick home installed by JD Home Solutions" width="900" height="600"></picture>
@@ -1489,7 +1471,7 @@ document.addEventListener('click', function (e) {
     <p class="cs-all"><a href="/case-studies">See all case studies &#8594;</a></p>
     <div class="mini-quotes">
       <figure class="mini-quote">
-        <blockquote>&ldquo;The Christmas lights leads started coming in almost instantly, and they&rsquo;ve been quality enquiries from people actually looking to book. It&rsquo;s made a real difference in filling our schedule.&rdquo;</blockquote>
+        <blockquote>&ldquo;The Christmas lights leads started coming in almost instantly, and they&rsquo;ve been quality inquiries from people actually looking to book. It&rsquo;s made a real difference in filling our schedule.&rdquo;</blockquote>
         <figcaption>Jake Daoust, <a href="https://jdhomesolutions.ca" target="_blank" rel="noopener">JD Home Solutions</a>, Barrie, ON</figcaption>
       </figure>
       <figure class="mini-quote">
@@ -1521,7 +1503,7 @@ document.addEventListener('click', function (e) {
           <div><dt>Where inquiries go</dt><dd>That website&rsquo;s calls and form inquiries go to your business.</dd></div>
           <div><dt>What you pay</dt><dd>From $200 a month, plus HST, depending on your trade and area. No setup fee.</dd></div>
           <div><dt>How it starts</dt><dd>Your first 5 leads are free.</dd></div>
-          <div><dt>Exclusivity</dt><dd>Included. It covers the website you rent, not every website in your area.</dd></div>
+          <div><dt>Exclusivity</dt><dd>Every call and form from your site goes only to your business. See <a href="/terms">Terms of Service</a>.</dd></div>
           <div><dt>Commitment</dt><dd>No long-term contract. Cancel any time.</dd></div>
         </dl>
         <div class="option-btns">
@@ -1559,28 +1541,12 @@ document.addEventListener('click', function (e) {
     <h2>Straight answers</h2>
     <div class="faq-grid">
       <div class="faq-item">
-        <h3>What&rsquo;s the difference between the two options?</h3>
-        <p>With exclusive leads, we own and run the website and its inquiries go to your business for a flat monthly fee. With ownership, we build a website for your trade and service area and transfer it to you for an upfront price. Both are separate lead-generation websites, not a redesign of your current business website.</p>
-      </div>
-      <div class="faq-item">
         <h3>What counts as a lead?</h3>
         <p>A call or form inquiry received through the website that includes a working contact method and a request related to your trade and area. Spam, duplicate inquiries and requests clearly outside your trade or area don&rsquo;t count toward your free or paid leads. If you think a lead shouldn&rsquo;t count, tell us within 5 business days.</p>
       </div>
       <div class="faq-item">
         <h3>Are the leads exclusive to me?</h3>
-        <p>Yes. During your 5 free leads and for as long as you&rsquo;re current on the monthly fee, every lead from the website you rent goes to you only. We offer a website&rsquo;s free trial to one business at a time. Exclusivity covers that website, not other websites we run in the same trade or area.</p>
-      </div>
-      <div class="faq-item">
-        <h3>What happens after the 5 free leads?</h3>
-        <p>We confirm your flat monthly fee in writing. It starts at $200 a month, plus HST, depending on your trade and area. You&rsquo;re only billed if you confirm you want to continue. There&rsquo;s no long-term contract: you can cancel any time, and the current month isn&rsquo;t refunded.</p>
-      </div>
-      <div class="faq-item">
-        <h3>How much do exclusive leads cost?</h3>
-        <p>Your first 5 leads are free. After that it&rsquo;s a flat monthly fee from $200 a month, plus HST, depending on your trade and area. No setup fee, no per-lead charge, no percentage of the job, and no long-term contract.</p>
-      </div>
-      <div class="faq-item">
-        <h3>What does owning a website cost?</h3>
-        <p>One upfront price to us: $1,500 for one website, $1,250 each for 3, or $1,000 each for 5 (CAD, plus HST). After handover, you pay your own domain renewal and any hosting or phone costs directly to those providers. Ongoing updates and support aren&rsquo;t included in that price; they&rsquo;re available as a paid option, quoted separately.</p>
+        <p>Yes. Every call and form from the website you rent goes only to your business. See our <a href="/terms" style="color:var(--blue);font-weight:600;">Terms of Service</a> for the full details.</p>
       </div>
       <div class="faq-item">
         <h3>Do you guarantee rankings or a number of leads?</h3>
@@ -1588,11 +1554,11 @@ document.addEventListener('click', function (e) {
       </div>
       <div class="faq-item">
         <h3>How is this different from HomeStars or Thumbtack?</h3>
-        <p>Those platforms can send the same lead to several contractors at once. Each of our rented websites sends its inquiries to one business, or you own the website outright. <a href="/homestars-alternative" style="color:var(--blue);font-weight:600;">See the full comparison &rarr;</a></p>
+        <p>Those platforms can send the same lead to several contractors at once. Each of our rented websites sends its inquiries to one business, or you own the website outright. <a href="/homestars-alternative" style="color:var(--blue);font-weight:600;">See the full comparison</a>.</p>
       </div>
       <div class="faq-item">
         <h3>What trades and areas do you work in?</h3>
-        <p>Almost any trade customers search for: renovation, roofing, plumbing, electrical, HVAC, mold removal, waterproofing, cleaning, landscaping, snow removal, Christmas lights, handyman, home additions, flooring, driveway sealing, polymeric sand, drain service, dryer vent cleaning, water treatment, wildlife removal, security cameras, car detailing, appliance installation, property maintenance, moving box and bin rental, airport limo and chauffeur, real estate and rental properties, and more. Our current network is centred on Guelph, Kitchener, Waterloo and Cambridge, Ontario, and we build new websites for contractors anywhere in Canada and beyond.</p>
+        <p>We work with home-service trades such as plumbing, electrical, HVAC, roofing, renovation, mold removal, waterproofing, landscaping, snow removal, cleaning, fencing, tree service, and junk removal. Don&rsquo;t see yours? Ask us. Our current network is centred on Guelph, Kitchener, Waterloo and Cambridge, Ontario, and we build new websites for contractors anywhere in Canada and beyond.</p>
       </div>
     </div>
   </div>
@@ -1810,14 +1776,12 @@ document.addEventListener('click', function (e) {
     <div class="footer-bottom">
       <div class="footer-links">
         <a href="/how-it-works">Exclusive Leads</a>
-        <a href="/build-your-own-lead-site">Own a Website</a>
         <a href="/pricing">Pricing</a>
         <a href="/case-studies">Results</a>
-        <a href="/about">About</a>
-        <a href="/blog/">Blog</a>
-        <a href="/contractor-application">Sign Up</a>
-        <a href="/terms">Terms of Service</a>
-        <a href="/privacy">Privacy Policy</a>
+        <a href="/available-sites">Available Sites</a>
+        <a href="/build-your-own-lead-site">Own a Website</a>
+        <a href="/terms">Terms</a>
+        <a href="/privacy">Privacy</a>
         <a href="mailto:hello@weprovideleads.com">Contact</a>
       </div>
       <p>&copy; 2026 WeProvideLeads &middot; Operated by Messley Inc. &middot; 5 Edinburgh Rd S, Unit 21, Guelph, ON N1H 5N8</p>
