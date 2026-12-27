@@ -1267,6 +1267,17 @@
   .tp-link a:hover { text-decoration: underline; }
   .case-preview-main h2 { font-size: 1.55rem; font-weight: 800; color: var(--dark); line-height: 1.25; letter-spacing: -0.4px; margin-bottom: 14px; }
   @media (max-width: 560px) { .nav-cta { white-space: normal; max-width: 128px; text-align: center; line-height: 1.15; padding: 7px 10px; font-size: 0.78rem; } }
+  #sites-for-sale { background: var(--bg); }
+  #sites-for-sale .section-inner > h2, #sites-for-sale .section-label, #sites-for-sale .section-sub { text-align: center; }
+  #sites-for-sale .section-sub { margin-left: auto; margin-right: auto; max-width: 640px; }
+  .sale-teaser-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .sale-teaser-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 20px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .sale-teaser-card h3 { font-size: 1.05rem; font-weight: 800; color: var(--dark); line-height: 1.3; overflow-wrap: anywhere; }
+  .sale-teaser-trade { font-size: 0.78rem; font-weight: 700; color: var(--blue); text-transform: uppercase; letter-spacing: 0.4px; }
+  .sale-teaser-card p { font-size: 0.9rem; color: var(--mid); line-height: 1.5; margin: 0; }
+  .sale-teaser-price { font-size: 1rem; font-weight: 800; color: var(--dark); margin-top: auto; padding-top: 6px; }
+  .sale-teaser-cta { text-align: center; margin: 28px 0 0; }
+  @media (max-width: 900px) { .sale-teaser-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -1531,6 +1542,39 @@ document.addEventListener('click', function (e) {
       </div>
     </div>
     <p class="cmp-foot">Not sure which fits? Choose &ldquo;Help me choose&rdquo; below and we&rsquo;ll walk you through both. <a href="/pricing">How pricing works &rarr;</a></p>
+  </div>
+</section>
+
+<!-- ALREADY-BUILT SITES FOR SALE -->
+<section id="sites-for-sale" aria-labelledby="sites-for-sale-heading">
+  <div class="section-inner">
+    <div class="section-label">For sale</div>
+    <h2 id="sites-for-sale-heading">Buy a site that's already generating leads.</h2>
+    <p class="section-sub">These are live local trade websites already bringing in inquiries that you can buy outright (one-time CAD + HST, no monthly rental).</p>
+    <div class="sale-teaser-grid">
+      <article class="sale-teaser-card">
+        <h3>guelphmovers.com</h3>
+        <p class="sale-teaser-trade">Moving website, Guelph</p>
+        <p>47 real customer inquiries in the last 90 days (Dec 14, 2026 lead audit)</p>
+        <p>58 Google Search clicks and 11,565 impressions (Sep 25 to Dec 23, 2026)</p>
+        <p class="sale-teaser-price">Price: CAD $15,000 + HST, one-time</p>
+      </article>
+      <article class="sale-teaser-card">
+        <h3>guelphelectrical.com</h3>
+        <p class="sale-teaser-trade">Electrical website, Guelph</p>
+        <p>16 real customer inquiries in the last 90 days (Dec 14, 2026 lead audit)</p>
+        <p>35 Google Search clicks and 4,336 impressions (Sep 25 to Dec 23, 2026)</p>
+        <p class="sale-teaser-price">Price: CAD $7,500 + HST, one-time</p>
+      </article>
+      <article class="sale-teaser-card">
+        <h3>guelphjunkremoval.com</h3>
+        <p class="sale-teaser-trade">Junk removal website, Guelph</p>
+        <p>25 real customer inquiries in the last 90 days (Dec 14, 2026 lead audit)</p>
+        <p>61 Google Search clicks and 4,342 impressions (Sep 25 to Dec 23, 2026)</p>
+        <p class="sale-teaser-price">Price: CAD $6,000 + HST, one-time</p>
+      </article>
+    </div>
+    <p class="sale-teaser-cta"><a href="/available-sites" class="avail-cta">See all 14 sites for sale</a></p>
   </div>
 </section>
 
