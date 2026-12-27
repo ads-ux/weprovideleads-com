@@ -650,10 +650,12 @@
 
   /* RENT OR OWN */
   #options { background: var(--white); padding-top: 56px; padding-bottom: 56px; }
-  .options-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
-  .option-card { background: var(--bg); border: 2px solid var(--border); border-radius: var(--radius); padding: 30px 28px; display: flex; flex-direction: column; scroll-margin-top: 90px; }
+  .options-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
+  .option-card { background: var(--bg); border: 2px solid var(--border); border-radius: var(--radius); padding: 26px 22px; display: flex; flex-direction: column; scroll-margin-top: 90px; min-width: 0; }
   .option-card.option-own { border-color: var(--blue); background: var(--blue-lt); }
-  .option-card h3 { font-size: 1.4rem; font-weight: 800; color: var(--dark); margin-bottom: 4px; }
+  .option-card.option-buy { border-color: #93c5fd; }
+  .option-card h3 { font-size: 1.22rem; font-weight: 800; color: var(--dark); margin-bottom: 4px; line-height: 1.25; }
+  @media (max-width: 980px) { .options-grid { grid-template-columns: 1fr; } }
   .option-pay { font-size: 1.15rem; font-weight: 800; color: var(--blue); margin-bottom: 14px; }
   .option-card p { font-size: 1rem; color: var(--mid); line-height: 1.65; margin-bottom: 14px; }
   .option-card ul { list-style: none; margin: 0 0 22px; padding: 0; }
@@ -1245,7 +1247,7 @@
 </style><script src="https://analytics.ahrefs.com/analytics.js" data-key="Gm5UeRTrBUrQXAV7KeG/qA" async></script><style>.cta-band .btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}.cta-band .b1{background:var(--blue);color:#fff;padding:15px 30px;border-radius:8px;font-weight:700;text-decoration:none}.cta-band .b1:hover{background:var(--blue-dk)}.cta-band .b2{border:2px solid var(--border);color:var(--dark);padding:15px 30px;border-radius:8px;font-weight:600;text-decoration:none}.cta-band .b2:hover{border-color:var(--blue)}</style>
 <style>
   .cmp { margin: 0 0 22px; }
-  .cmp > div { display: grid; grid-template-columns: 150px 1fr; gap: 12px; padding: 11px 0; border-top: 1px solid var(--border); }
+  .cmp > div { display: grid; grid-template-columns: 1fr; gap: 2px; padding: 11px 0; border-top: 1px solid var(--border); }
   .cmp dt { font-size: 0.86rem; font-weight: 700; color: var(--dark); }
   .cmp dd { margin: 0; font-size: 0.93rem; color: var(--mid); line-height: 1.55; }
   .cmp dd a { color: var(--blue); font-weight: 600; text-decoration: none; }
@@ -1499,12 +1501,12 @@ document.addEventListener('click', function (e) {
   </div>
 </section>
 
-<!-- COMPARE THE TWO OPTIONS -->
+<!-- COMPARE THE THREE OPTIONS -->
 <section id="options" aria-labelledby="options-heading">
   <div class="section-inner">
-    <div class="section-label">Two Ways to Work With Us</div>
-    <h2 id="options-heading">Compare the two options</h2>
-    <p class="section-sub">Both are local websites built to be found by customers searching for your trade in your area. The difference is who owns the website and how you pay.</p>
+    <div class="section-label">Three Ways to Work With Us</div>
+    <h2 id="options-heading">Compare the three options</h2>
+    <p class="section-sub">All three are local websites built to be found by customers searching for your trade in your area. The difference is who owns the website and how you pay.</p>
     <div class="options-grid">
       <div class="option-card option-rent" id="rent">
         <h3>Get exclusive leads</h3>
@@ -1541,8 +1543,24 @@ document.addEventListener('click', function (e) {
           <a href="/available-sites" class="option-link">Sites available now</a>
         </div>
       </div>
+      <div class="option-card option-buy" id="buy">
+        <h3>Buy an existing website</h3>
+        <div class="option-pay">One-time purchase from our marketplace</div>
+        <p>Buy a live site that is already ranked and generating inquiries in your trade and city.</p>
+        <dl class="cmp">
+          <div><dt>Who owns the website</dt><dd>You do, once it&rsquo;s paid in full and transferred.</dd></div>
+          <div><dt>Where inquiries go</dt><dd>Every existing and future call and form inquiry goes directly to your business.</dd></div>
+          <div><dt>What you pay</dt><dd>$2,500 to $15,000, plus HST, depending on traffic and lead history.</dd></div>
+          <div><dt>How it starts</dt><dd>Pick a live site from our marketplace. We transfer the domain and site, and include a Google Business Profile (transferred if live, or set up for your business, subject to Google verification).</dd></div>
+          <div><dt>Exclusivity</dt><dd>The website is yours, so every inquiry from it is yours.</dd></div>
+          <div><dt>Commitment</dt><dd>No ongoing payments to us. You pay your own domain renewal and any hosting or phone costs directly to those providers.</dd></div>
+        </dl>
+        <div class="option-btns">
+          <a href="/available-sites" class="option-btn">Browse available sites</a>
+        </div>
+      </div>
     </div>
-    <p class="cmp-foot">Not sure which fits? Choose &ldquo;Help me choose&rdquo; below and we&rsquo;ll walk you through both. <a href="/pricing">How pricing works &rarr;</a></p>
+    <p class="cmp-foot">Not sure which fits? Choose &ldquo;Help me choose&rdquo; below and we&rsquo;ll walk you through all three. <a href="/pricing">How pricing works &rarr;</a></p>
   </div>
 </section>
 
@@ -1654,7 +1672,7 @@ document.addEventListener('click', function (e) {
           <legend>Which option interests you?</legend>
           <label class="service-opt" for="fsvc-rent"><input type="radio" id="fsvc-rent" name="service" value="Rent a website (pay monthly)" aria-describedby="fsvc-rent-error"> <span><strong>Get exclusive leads</strong> &mdash; flat monthly fee. First 5 leads free.</span></label>
           <label class="service-opt" for="fsvc-own"><input type="radio" id="fsvc-own" name="service" value="Own a website (pay once)"> <span><strong>Own your website</strong> &mdash; upfront build price. We build it, then transfer it to you.</span></label>
-          <label class="service-opt" for="fsvc-unsure"><input type="radio" id="fsvc-unsure" name="service" value="Not sure yet"> <span><strong>Help me choose</strong> &mdash; talk me through both.</span></label>
+          <label class="service-opt" for="fsvc-unsure"><input type="radio" id="fsvc-unsure" name="service" value="Not sure yet"> <span><strong>Help me choose</strong> &mdash; talk me through all three.</span></label>
           <span class="form-error" id="fsvc-rent-error">Please choose an option.</span>
         </fieldset>
         <div class="form-row">
