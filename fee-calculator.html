@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How We Work Out Your Fee | WeProvideLeads</title>
+<meta name="description" content="See what you'd pay WeProvideLeads and what you'd keep, using your own numbers.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.png">
+<meta property="og:title" content="How we work out your fee">
+<meta property="og:description" content="Put in your own numbers and see what you'd pay and what you'd keep.">
+<meta property="og:image" content="https://weprovideleads.com/og-image.png">
+<style>
+:root{--blue:#1a56db;--dk:#1345b7;--lt:#eff4ff;--ink:#111827;--mid:#374151;--line:#cfd6e4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,44px) max(5vw,16px)}.band>*{max-width:1080px;margin-inline:auto}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;margin-block:14px 10px;letter-spacing:-.02em}h2{font-size:22px;line-height:1.2;margin-block:0 14px}p{margin-block:0 12px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>.logo{font-weight:800;font-size:19px}.logo span{color:var(--blue)}.lead{font-size:17px;color:var(--mid)}.lead>span{display:block;max-width:64ch}
+label{display:block}label>span{display:block;font-size:14px;font-weight:600;color:var(--mid);margin-bottom:4px}
+.in{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:8px;background:#fff;font-weight:400;overflow:hidden}.in:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px #1a56db33}
+.in i{font-style:normal;color:#5b6472;padding-inline:10px 0}input+i{padding-inline:0 10px!important}input{width:100%;height:44px;border:0;outline:0;background:none;color:inherit;font-family:inherit;font-size:16px;padding-inline:10px;appearance:textfield;-moz-appearance:textfield}input::-webkit-inner-spin-button{display:none}
+.top{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px}</style>
+<header class="band" style="padding-bottom:0"><div><a class="logo" href="/" style="color:inherit;text-decoration:none">We<span>Provide</span>Leads</a></div>
+<h1>How we work out your fee</h1>
+<p class="lead"><span>Your fee is a share of the work our leads should bring you. Put in your own numbers and see what you'd pay and what you'd keep.</span></p></header>
+<main class="band" style="padding-top:20px"><div class="top"><label for="leads"><span>Leads per month</span><b class="in"><input id="leads" type="number" inputmode="decimal" min="0" value="10"></b></label><label for="rate"><span>Our share of sales</span><b class="in"><input id="rate" type="number" inputmode="decimal" min="0" max="100" value="10"><i>%</i></b></label></div><p id="low" role="status" style="font-size:15px;margin-top:8px;color:var(--mid)"></p>
+<style>.rows{margin-top:26px!important}.row{display:grid;grid-template-columns:1.5fr 1.1fr 1fr 1fr 1fr;gap:12px;padding-block:10px;border-top:1px solid #e5e7eb}.row:not(:first-of-type) label>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:680px){.row{grid-template-columns:1fr 1fr;padding-block:16px}.row label:first-child{grid-column:1/-1}.row label>span{position:static!important;width:auto!important;height:auto!important;clip-path:none!important}}
+#mix{font-size:15px;margin-top:8px;color:var(--mid)}#mix.bad{color:#b42318;font-weight:600}</style>
+<div class="rows"><h2>Your jobs</h2><div class="row" role="group" aria-label="Service 1">
+<label for="n1"><span>Service</span><b class="in"><input id="n1" type="text" maxlength="40" value="Small job"></b></label>
+<label for="v1"><span>Average job</span><b class="in"><i>$</i><input id="v1" type="number" inputmode="decimal" min="0" value="1000"></b></label><label for="m1"><span>Share of leads</span><b class="in"><input id="m1" type="number" inputmode="decimal" min="0" max="100" value="30"><i>%</i></b></label><label for="c1"><span>Jobs you win</span><b class="in"><input id="c1" type="number" inputmode="decimal" min="0" max="100" value="30"><i>%</i></b></label><label for="p1"><span>Profit margin</span><b class="in"><input id="p1" type="number" inputmode="decimal" min="0" max="100" value="30"><i>%</i></b></label>
+</div><div class="row" role="group" aria-label="Service 2">
+<label for="n2"><span>Service</span><b class="in"><input id="n2" type="text" maxlength="40" value="Medium job"></b></label>
+<label for="v2"><span>Average job</span><b class="in"><i>$</i><input id="v2" type="number" inputmode="decimal" min="0" value="4000"></b></label><label for="m2"><span>Share of leads</span><b class="in"><input id="m2" type="number" inputmode="decimal" min="0" max="100" value="30"><i>%</i></b></label><label for="c2"><span>Jobs you win</span><b class="in"><input id="c2" type="number" inputmode="decimal" min="0" max="100" value="30"><i>%</i></b></label><label for="p2"><span>Profit margin</span><b class="in"><input id="p2" type="number" inputmode="decimal" min="0" max="100" value="30"><i>%</i></b></label>
+</div><div class="row" role="group" aria-label="Service 3">
+<label for="n3"><span>Service</span><b class="in"><input id="n3" type="text" maxlength="40" value="Large job"></b></label>
+<label for="v3"><span>Average job</span><b class="in"><i>$</i><input id="v3" type="number" inputmode="decimal" min="0" value="8000"></b></label><label for="m3"><span>Share of leads</span><b class="in"><input id="m3" type="number" inputmode="decimal" min="0" max="100" value="30"><i>%</i></b></label><label for="c3"><span>Jobs you win</span><b class="in"><input id="c3" type="number" inputmode="decimal" min="0" max="100" value="30"><i>%</i></b></label><label for="p3"><span>Profit margin</span><b class="in"><input id="p3" type="number" inputmode="decimal" min="0" max="100" value="30"><i>%</i></b></label>
+</div><div class="row" role="group" aria-label="Service 4">
+<label for="n4"><span>Service</span><b class="in"><input id="n4" type="text" maxlength="40" value="Extra-large job"></b></label>
+<label for="v4"><span>Average job</span><b class="in"><i>$</i><input id="v4" type="number" inputmode="decimal" min="0" value="15000"></b></label><label for="m4"><span>Share of leads</span><b class="in"><input id="m4" type="number" inputmode="decimal" min="0" max="100" value="10"><i>%</i></b></label><label for="c4"><span>Jobs you win</span><b class="in"><input id="c4" type="number" inputmode="decimal" min="0" max="100" value="30"><i>%</i></b></label><label for="p4"><span>Profit margin</span><b class="in"><input id="p4" type="number" inputmode="decimal" min="0" max="100" value="30"><i>%</i></b></label>
+</div><p id="mix" role="status"></p><p style="font-size:14px;color:#5b6472">Example numbers to start. Change any box and the results update.</p></div></main>
+<style>.res{background:var(--blue);color:#fff}.big{font-size:clamp(46px,9vw,84px);font-weight:800;line-height:1;letter-spacing:-.03em;margin-block:4px 8px}.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,64px);align-items:center}
+dl{margin:0}dl div{display:flex;justify-content:space-between;gap:16px;padding-block:9px;border-bottom:1px solid #ffffff4d}dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}dl .k{font-size:20px;border:0}
+button{height:46px;padding-inline:18px;border:0;border-radius:8px;background:#fff;color:var(--dk);font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:680px){.g{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band res"><div class="g"><div><div style="font-weight:600">Estimated monthly fee</div><div class="big" id="fee"></div><p id="note"></p><p id="say" style="font-size:17px"></p><button id="copy" type="button">Copy these results</button> <span id="ok" role="status"></span></div>
+<dl><div><dt>Jobs you'd win</dt><dd id="jobs"></dd></div><div><dt>Sales from those jobs</dt><dd id="rev"></dd></div><div><dt>Your profit before our fee</dt><dd id="prof"></dd></div><div><dt>Our fee</dt><dd id="fee2"></dd></div><div><dt>Cost per lead</dt><dd id="per"></dd></div><div class="k"><dt>Profit you keep</dt><dd id="keep"></dd></div></dl></div></section>
+<style>.how{background:var(--lt)}.how ul{margin-block:0;padding-left:20px;max-width:1080px}.how li{margin-bottom:8px;max-width:70ch}</style>
+<section class="band how"><div><h2>Before you pay anything</h2><ul><li>Your first 5 leads are free, so you can test your own win rate.</li><li>After that, it's a flat monthly fee, from $200 plus HST. No setup fee and no long-term contract.</li><li>Spam, duplicates, and requests outside your trade or area don't count as leads.</li><li>This is an estimate, not a guarantee of leads or sales. We confirm your actual fee in writing first.</li></ul>
+<p style="margin-top:18px">Questions? Call <a href="tel:+12268875522" style="color:var(--dk);font-weight:600">(226) 887-5522</a> or email <a href="mailto:hello@weprovideleads.com" style="color:var(--dk);font-weight:600">hello@weprovideleads.com</a>.</p></div></section>
+<script>{
+const MIN=200,LOW=5,$=i=>document.getElementById(i),n=i=>Math.max(0,parseFloat($(i).value)||0),pc=i=>Math.min(100,n(i))/100;
+const m=x=>(x<0?'-$':'$')+Math.abs(Math.round(x)).toLocaleString('en-CA'),d=x=>(Math.round(x*10)/10).toLocaleString('en-CA');
+let text='';
+function calc(){
+ const L=n('leads'),r=Math.max(LOW/100,pc('rate'));let jobs=0,rev=0,prof=0,mix=0;
+ for(let i=1;i<5;i++){const j=L*pc('m'+i)*pc('c'+i),s=j*n('v'+i);mix+=pc('m'+i)*100;jobs+=j;rev+=s;prof+=s*pc('p'+i)}
+ mix=Math.round(mix*10)/10;const good=mix===100,has=rev>0&&good,raw=rev*r,low=raw<MIN,fee=Math.max(MIN,raw),keep=prof-fee;
+ $('mix').className=good?'':'bad';
+ $('mix').textContent=good?'Share of leads adds up to 100%.':'Share of leads adds up to '+mix+'%. It needs to be 100% to work out your fee.';
+ const put=(i,x)=>$(i).textContent=has?x:'–';
+ put('fee',m(fee));put('fee2',m(fee));put('jobs',d(jobs));put('rev',m(rev));put('prof',m(prof));put('per',m(fee/L));put('keep',m(keep));
+ $('note').textContent=has?(low?'plus HST. This is our minimum monthly fee.':'plus HST. That\'s '+d(r*100)+'% of '+m(rev)+' in sales.'):'Fill in your numbers above to see your fee.';
+ $('say').textContent=!has?'':keep>0?'About '+d(jobs)+' jobs a month, with '+m(keep)+' in profit left after paying us.':'At these numbers the fee is more than your profit. Talk to us before you sign up.';
+ text=has?'WeProvideLeads estimate\n'+d(L)+' leads a month, about '+d(jobs)+' jobs won\nSales: '+m(rev)+'\nMonthly fee: '+m(fee)+' plus HST ('+m(fee/L)+' per lead)\nProfit left after our fee: '+m(keep)+'\nEstimate only. Your first 5 leads are free.':'';
+ $('copy').disabled=!has;$('copy').style.opacity=has?1:.55;$('ok').textContent='';
+}
+const under=()=>$('rate').value!==''&&n('rate')<LOW;
+document.addEventListener('input',e=>{if(e.target.id==='rate')$('low').textContent=under()?'Our lowest share is '+LOW+'%, so the results use '+LOW+'%.':'';calc()});
+$('rate').addEventListener('change',()=>{const x=$('rate');if(x.value==='')x.value=10;else if(under())x.value=LOW;else if(n('rate')>100)x.value=100;calc()});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text);$('ok').textContent='Copied'}catch(e){$('ok').textContent='Copy was blocked here'}});
+calc();
+}</script>
+</body></html>
